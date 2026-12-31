@@ -85,20 +85,9 @@ export type Base64EncodedData = {
 };
 
 type DeserializeSingleParms =
-	| string
-	| object
-	| number
-	| Base64EncodedData
-	| null
-	| boolean;
+	string | object | number | Base64EncodedData | null | boolean;
 type DeserializeSingleReturn =
-	| string
-	| object
-	| number
-	| ArrayBuffer
-	| Uint8Array
-	| null
-	| boolean;
+	string | object | number | ArrayBuffer | Uint8Array | null | boolean;
 
 export function deserializeSingle(
 	parsed: DeserializeSingleParms,
